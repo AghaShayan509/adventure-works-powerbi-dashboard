@@ -8,7 +8,11 @@ An interactive 2-page **Power BI** sales, profitability, returns, and customer a
 
 ## Dashboard preview
 
+### 1. Executive Overview
 ![Adventure Works Cycles Overview](assets/adventure-works-overview.png)
+
+### 2. Customer Detail
+![Adventure Works Cycles Customer Detail](assets/adventure-works-customer-detail.jpg)
 
 ---
 
